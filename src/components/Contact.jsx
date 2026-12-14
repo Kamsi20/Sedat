@@ -47,13 +47,13 @@ export function Contact() {
         </p>
 
         <div className="contact-details">
-          <div>
-            <span>EMAIL</span>
+          <div className="bg-gray-200 w-80 rounded-2xl px-5 py-2  text-black hover:bg-gray-700">
+            <span className="font-bold colour-black">EMAIL</span>
             <a href={`mailto:${company.email}`}>{company.email}</a>
           </div>
 
-          <div>
-            <span>WHATSAPP</span>
+          <div className="bg-gray-200 w-80 rounded-2xl px-5 py-2  text-black hover:bg-gray-700">
+            <span className="font-bold colour-black">WHATSAPP</span>
 
             {whatsappNumber ? (
               <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
@@ -64,7 +64,7 @@ export function Contact() {
             )}
           </div>
 
-          <div>
+          <div  className="bg-gray-200 w-80 rounded-2xl px-5 py-2  text-black">
             <span>OFFICE</span>
             <p>{contactInfo?.address || company.address}</p>
           </div>
